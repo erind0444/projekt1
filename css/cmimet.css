@@ -1,0 +1,20 @@
+/* Pricing */
+        .pricing { padding: 25px 0 105px; }
+        .pricing-layout { display: grid; grid-template-columns: .78fr 1.22fr; gap: 55px; align-items: center; }
+        .pricing-copy h2 { margin: 13px 0 15px; font: 600 clamp(2.2rem,4vw,3.55rem)/1.12 var(--display); letter-spacing: -.06em; }
+        .pricing-copy p { margin: 0; color: var(--muted); }
+        .pricing-points { display: grid; gap: 13px; margin-top: 25px; }
+        .pricing-points span { display: flex; align-items: center; gap: 10px; color: #c8d6cd; font-size: .83rem; }
+        .check { display: grid; width: 20px; height: 20px; place-items: center; border-radius: 50%; background: rgba(130,213,245,.14); color: var(--green); font-size: .72rem; }
+        .price-card { padding: 30px; border: 1px solid rgba(130,213,245,.27); border-radius: 10px; background: linear-gradient(145deg, #142e40, #0b1c2a); box-shadow: 0 20px 60px rgba(0,0,0,.18); }
+        .price-card-head { display: flex; justify-content: space-between; gap: 18px; align-items: start; padding-bottom: 21px; border-bottom: 1px solid var(--line); }
+        .price-card-head small { color: var(--muted); font-size: .76rem; }
+        .price-card-head h3 { margin: 4px 0 0; font: 700 1.22rem var(--display); }
+        .price-tag { padding: 5px 10px; border-radius: 30px; background: rgba(130,213,245,.12); color: var(--green); font-size: .66rem; white-space: nowrap; }
+        .price-options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-top: 20px; }
+        .price-option { padding: 18px; border: 1px solid var(--line); border-radius: 7px; background: rgba(7,19,15,.4); }
+        .price-option.featured { border-color: rgba(130,213,245,.4); }
+        .price-option span { color: var(--muted); font-size: .75rem; }
+        .price-option strong { display: block; margin: 6px 0 3px; font: 700 1.75rem var(--display); letter-spacing: -.06em; }
+        .price-option small { color: #81958a; font-size: .69rem; }
+        .price-disclaimer { margin: 14px 0 0; color: #84998d; font-size: .69rem; }

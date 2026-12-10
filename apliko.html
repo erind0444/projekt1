@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7fafb">
+    <meta name="description" content="Kontabilitet i qartë, këshillim i besueshëm dhe aplikim i thjeshtë për biznesin tuaj.">
+    <title>Head Accounting — Aplikimi</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/aplikimi.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/brand.css">
+</head>
+<body>
+<header class="header">
+        <nav class="nav container" aria-label="Navigimi kryesor">
+            <a class="brand" href="ballina.html" aria-label="Head Accounting, ballina">
+                <span class="brand-mark" aria-hidden="true">H</span>
+                <span class="brand-name">HEAD ACCOUNTING &amp; AUDIT<span>KONTABILITET &amp; AUDITIM · PRIZREN</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="sherbimet.html">Shërbimet</a>
+                <a href="cmimet.html">Çmimet</a>
+                <a href="apliko.html">Apliko</a>
+                <a href="pyetje.html">Pyetje të shpeshta</a>
+            </div>
+            <a class="button" href="apliko.html">Fillo aplikimin <span class="arrow">↗</span></a>
+            <button class="menu-toggle" type="button" aria-label="Hap menynë" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+        </nav>
+    </header>
+<main>
+<section class="apply-section" id="apliko">
+            <div class="container">
+                <div class="apply-panel reveal">
+                    <aside class="apply-aside">
+                        <span class="eyebrow">Hapi i parë</span>
+                        <h2>Le t’i vendosim financat në rregull.</h2>
+                        <p>Plotësoni të dhënat bazë dhe ekipi ynë do t’ju kontaktojë për një ofertë të personalizuar.</p>
+                        <div class="steps">
+                            <div class="step"><span class="step-number">1</span>Na tregoni për biznesin tuaj</div>
+                            <div class="step"><span class="step-number">2</span>Merrni vlerësim fillestar</div>
+                            <div class="step"><span class="step-number">3</span>Vendosim bashkë për hapat tjerë</div>
+                        </div>
+                    </aside>
+                    <div class="apply-form-wrap">
+                        <div class="form-heading">
+                            <div><h3>Aplikim për shërbime</h3><p>Fushat me * janë të obligueshme.</p></div>
+                            <span class="secure-label">♧ Të dhënat tuaja mbeten private</span>
+                        </div>
+                        <form id="application-form">
+                            <div class="form-grid">
+                                <div class="field">
+                                    <label for="business-name">Emri i biznesit *</label>
+                                    <input id="business-name" name="businessName" type="text" placeholder="p.sh. Biznesi Juaj SH.P.K." autocomplete="organization" required minlength="2">
+                                </div>
+                                <div class="field">
+                                    <label for="contact-name">Emri i kontaktit *</label>
+                                    <input id="contact-name" name="contactName" type="text" placeholder="Emri dhe mbiemri" autocomplete="name" required minlength="2">
+                                </div>
+                                <div class="field field-full">
+                                    <label for="business-number">Numri unik i biznesit * <span>(10 shifra)</span></label>
+                                    <div class="number-row">
+                                        <input id="business-number" name="businessNumber" type="text" inputmode="numeric" autocomplete="off" placeholder="p.sh. 810000000" pattern="[0-9]{10}" maxlength="10" aria-describedby="lookup-message" required>
+                                        <button class="lookup-button" id="lookup-button" type="button">Kontrollo ATK ↗</button>
+                                    </div>
+                                    <p class="lookup-message" id="lookup-message" role="status">Kontrolli zyrtar kërkon lidhje me shërbimin e ATK-së; ky formular nuk kryen verifikim automatik.</p>
+                                </div>
+                                <div class="field field-full">
+                                    <span class="field-label">A është biznesi i regjistruar në TVSH? *</span>
+                                    <div class="vat-options">
+                                        <div class="vat-option"><input id="vat-yes" type="radio" name="vatStatus" value="yes" required><label for="vat-yes">Po, në TVSH</label></div>
+                                        <div class="vat-option"><input id="vat-no" type="radio" name="vatStatus" value="no"><label for="vat-no">Jo, jashtë TVSH-së</label></div>
+                                        <div class="vat-option"><input id="vat-unknown" type="radio" name="vatStatus" value="unknown"><label for="vat-unknown">Nuk jam i sigurt</label></div>
+                                    </div>
+                                </div>
+                                <div class="field">
+                                    <label for="capital">Forma e regjistrimit dhe madhësia e biznesit *</label>
+                                    <select id="capital" name="capital" required>
+                                        <option value="" disabled selected>Zgjidhni formën e biznesit</option>
+                                        <option value="bi-small">B.I. i vogël</option>
+                                        <option value="bi-large">B.I. i madh</option>
+                                        <option value="shpk-small">SH.P.K. e vogël</option>
+                                        <option value="shpk-large">SH.P.K. e madhe</option>
+                                    </select>
+                                </div>
+                                <div class="field">
+                                    <label for="service">Shërbimi që ju nevojitet *</label>
+                                    <select id="service" name="service" required>
+                                        <option value="" disabled selected>Zgjidhni shërbimin</option>
+                                        <option>Kontabilitet mujor</option>
+                                        <option>Deklarime tatimore</option>
+                                        <option>Pagat dhe stafi</option>
+                                        <option>Këshillim për biznes</option>
+                                        <option>Paketë e plotë</option>
+                                    </select>
+                                </div>
+                                <div class="field">
+                                    <label for="email">Email *</label>
+                                    <input id="email" name="email" type="email" placeholder="emri@biznesi.com" autocomplete="email" required>
+                                </div>
+                                <div class="field">
+                                    <label for="phone">Telefoni *</label>
+                                    <input id="phone" name="phone" type="tel" placeholder="+383 4X XXX XXX" autocomplete="tel" required>
+                                </div>
+                                <div class="field field-full">
+                                    <div class="quote-box" aria-live="polite">
+                                        <span>Vlerësim fillestar mujor</span>
+                                        <strong id="quote-value">Plotësoni profilin</strong>
+                                    </div>
+                                </div>
+                                <div class="field field-full">
+                                    <label for="message">Mesazh <span>(opsionale)</span></label>
+                                    <textarea id="message" name="message" placeholder="Shkruani shkurt çfarë ju nevojitet..."></textarea>
+                                </div>
+                            </div>
+                            <div class="form-bottom">
+                                <label class="consent"><input type="checkbox" name="consent" required><span>Pajtohem që të dhënat e mia të përdoren vetëm për t'u kontaktuar lidhur me këtë kërkesë. *</span></label>
+                                <button class="button" type="submit">Dërgo aplikimin <span class="arrow">↗</span></button>
+                            </div>
+                            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section></main>
+<footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-about">
+                    <a class="brand" href="ballina.html"><span class="brand-mark" aria-hidden="true">H</span><span class="brand-name">HEAD ACCOUNTING &amp; AUDIT<span>KONTABILITET &amp; AUDITIM · PRIZREN</span></span></a>
+                    <p>Partneri juaj në kontabilitet, deklarime dhe vendime të sigurta për biznesin.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="sherbimet.html">Shërbimet</a><a href="cmimet.html">Çmimet</a><a href="apliko.html">Apliko</a><a href="pyetje.html">Pyetje të shpeshta</a><a href="https://www.facebook.com/p/Head-Accounting-Audit-100070633946484/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© <span id="year"></span> Head Accounting. Të gjitha të drejtat e rezervuara.</span><span>Numrat e saktë. Vendime më të mira.</span></div>
+        </div>
+    </footer>
+<script src="js/site.js"></script>
+<script src="js/aplikimi.js"></script>
+</body>
+</html>

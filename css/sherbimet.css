@@ -1,0 +1,18 @@
+/* Services */
+        .services { padding: 110px 0 100px; }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+        .service-card {
+            position: relative;
+            min-height: 248px;
+            padding: 27px 25px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: linear-gradient(145deg, rgba(19,45,63,.82), rgba(9,27,41,.75));
+            transition: transform .25s ease, border-color .25s ease, background .25s ease;
+        }
+        .service-card:hover { transform: translateY(-5px); border-color: rgba(130,213,245,.4); background: #132d40; }
+        .service-icon { display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid rgba(130,213,245,.24); border-radius: 8px; background: rgba(130,213,245,.09); color: var(--green); font-size: 1.2rem; }
+        .service-card h3 { margin: 21px 0 8px; font: 700 1.12rem var(--display); letter-spacing: -.03em; }
+        .service-card p { margin: 0; color: var(--muted); font-size: .84rem; }
+        .service-number { position: absolute; top: 22px; right: 24px; color: rgba(232,246,236,.2); font: 600 .75rem var(--display); }

@@ -1,0 +1,403 @@
+:root {
+    color-scheme: light;
+    --bg: #f7fafb;
+    --panel: #ffffff;
+    --panel-light: #edf5f7;
+    --line: #dce7eb;
+    --text: #172a35;
+    --muted: #627783;
+    --green: #10bdb5;
+    --green-dark: #dff7f5;
+    --mint: #4d94ed;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+body::before,
+body::after {
+    display: none;
+}
+
+.header {
+    border-bottom-color: rgba(23, 42, 53, .09);
+    background: rgba(255, 255, 255, .94);
+}
+
+.nav-links a,
+.footer-links,
+.footer-bottom {
+    color: #536873;
+}
+
+.brand-mark {
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    border: 0;
+    border-radius: 9px;
+    background: #303537 url("../images/head-accounting-logo.png") center / cover no-repeat;
+    color: transparent;
+    text-indent: -9999px;
+}
+
+.brand-name span {
+    color: #667b86;
+}
+
+.button {
+    border-radius: 999px;
+    background: var(--green);
+    color: #073637;
+}
+
+.button:hover {
+    background: #38d2c9;
+}
+
+.button-ghost {
+    border-color: #cfdbdf;
+    background: #fff;
+    color: var(--text);
+}
+
+.button-ghost:hover {
+    border-color: var(--green);
+    background: #effcfb;
+}
+
+.hero {
+    padding-top: 82px;
+    background: #fff;
+}
+
+.hero::before,
+.hero::after {
+    display: none;
+}
+
+.hero h1 {
+    color: #142b39;
+}
+
+.hero h1 em,
+.accent {
+    color: #159eaa;
+}
+
+.hero-copy > p,
+.office-copy > p,
+.section-heading p,
+.pricing-copy p {
+    color: #627783;
+}
+
+.hero-proof,
+.trust-item,
+.office-points li,
+.pricing-points span {
+    color: #4e636e;
+}
+
+.avatar {
+    border-color: #fff;
+    background: #4d94ed;
+    color: #fff;
+}
+
+.avatar:nth-child(2) {
+    background: #159eaa;
+}
+
+.avatar:nth-child(3) {
+    background: #6aabc0;
+}
+
+.office-backdrop {
+    border-color: rgba(23, 42, 53, .14);
+    filter: saturate(.9);
+}
+
+.hero-art::before {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .04), rgba(11, 37, 49, .28)),
+        linear-gradient(0deg, rgba(11, 37, 49, .3), transparent 60%);
+}
+
+.dashboard-card {
+    border-color: rgba(23, 42, 53, .1);
+    background: rgba(255, 255, 255, .95);
+    color: var(--text);
+    box-shadow: 0 24px 70px rgba(20, 54, 68, .2);
+}
+
+.dashboard-status {
+    border-color: rgba(16, 189, 181, .28);
+    color: #078e88;
+}
+
+.chart span {
+    background: linear-gradient(180deg, #10bdb5, rgba(77, 148, 237, .4));
+}
+
+.chart-caption,
+.dashboard-label {
+    color: #627783;
+}
+
+.floating-note {
+    border-color: var(--line);
+    background: #fff;
+    color: var(--text);
+    box-shadow: 0 12px 30px rgba(20, 54, 68, .14);
+}
+
+.note-icon,
+.office-points li span,
+.check {
+    background: #e4f8f6;
+    color: #098e88;
+}
+
+.side-label {
+    color: #fff;
+}
+
+.trust-strip {
+    border-color: var(--line);
+    background: #f7fafb;
+}
+
+.trust-item + .trust-item {
+    border-left-color: var(--line);
+}
+
+.office-section {
+    background: #f7fafb;
+}
+
+.office-photo-main,
+.office-photo-small {
+    border-color: #fff;
+}
+
+.office-photo-main::after {
+    background: linear-gradient(transparent, rgba(11, 37, 49, .78));
+}
+
+.office-stamp {
+    border-color: var(--line);
+    background: rgba(255, 255, 255, .95);
+    color: var(--text);
+}
+
+.office-stamp span {
+    color: var(--muted);
+}
+
+.services {
+    background: #f7fafb;
+}
+
+.service-card {
+    border-color: var(--line);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 26px rgba(31, 69, 84, .04);
+}
+
+.service-card:hover {
+    border-color: rgba(16, 189, 181, .48);
+    background: #fff;
+    box-shadow: 0 14px 32px rgba(31, 69, 84, .09);
+}
+
+.service-icon {
+    border-color: #c9efec;
+    background: #e7f9f7;
+    color: #078e88;
+}
+
+.service-number {
+    color: rgba(23, 42, 53, .22);
+}
+
+.pricing {
+    background: #fff;
+}
+
+.price-card {
+    border-color: var(--line);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 18px 50px rgba(31, 69, 84, .08);
+}
+
+.price-option {
+    border-color: var(--line);
+    background: #f7fafb;
+}
+
+.price-option.featured {
+    border-color: rgba(16, 189, 181, .48);
+    background: #f0fbfa;
+}
+
+.price-tag {
+    background: #e4f8f6;
+    color: #078e88;
+}
+
+.price-option small,
+.price-disclaimer {
+    color: #667b86;
+}
+
+.apply-section,
+.faq {
+    background: #f7fafb;
+}
+
+.apply-panel {
+    border-color: var(--line);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.apply-aside {
+    background: linear-gradient(145deg, #398fe0, #17b9b0);
+}
+
+.apply-aside > p,
+.step {
+    color: rgba(255, 255, 255, .88);
+}
+
+.step-number {
+    border-color: rgba(255, 255, 255, .55);
+    color: #fff;
+}
+
+.secure-label,
+.field label,
+.field-label {
+    color: #405762;
+}
+
+.field label span {
+    color: #788c95;
+}
+
+.field input,
+.field select,
+.field textarea {
+    border-color: #d5e0e4;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: #8a9ba2;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(16, 189, 181, .12);
+}
+
+.field option {
+    background: #fff;
+    color: var(--text);
+}
+
+.lookup-button {
+    border-color: #b6e9e5;
+    background: #effaf9;
+    color: #078e88;
+}
+
+.lookup-message,
+.consent,
+.field label span {
+    color: #71858e;
+}
+
+.vat-option label {
+    color: #536873;
+}
+
+.vat-option input:checked + label {
+    border-color: var(--green);
+    background: #effaf9;
+    color: #078e88;
+}
+
+.vat-option input:checked + label::before {
+    border-color: var(--green);
+}
+
+.quote-box {
+    border-color: #c8eeeb;
+    background: #f2fbfa;
+}
+
+.quote-box span {
+    color: #536873;
+}
+
+.quote-box strong {
+    color: #078e88;
+}
+
+.form-feedback {
+    border-color: #b6e9e5;
+    background: #effaf9;
+    color: #176b67;
+}
+
+.faq-list,
+.faq-item {
+    border-color: var(--line);
+}
+
+.faq-item summary::after {
+    color: #078e88;
+}
+
+.faq-item p {
+    color: #627783;
+}
+
+.footer {
+    border-top-color: var(--line);
+    background: #fff;
+}
+
+.footer-bottom {
+    border-top-color: var(--line);
+}
+
+.menu-toggle {
+    border-color: var(--line);
+    color: var(--text);
+}
+
+@media (max-width: 700px) {
+    .nav-links {
+        border-bottom-color: var(--line);
+        background: #fff;
+    }
+
+    .nav-links a {
+        border-bottom-color: #e9eff1;
+    }
+
+    .price-card-head {
+        flex-direction: column;
+    }
+}

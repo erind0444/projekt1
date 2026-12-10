@@ -1,0 +1,76 @@
+@media (max-width: 900px) {
+            .hero-grid { gap: 25px; }
+            .hero-art { min-height: 385px; }
+            .art-orbit { width: 350px; height: 350px; }
+            .dashboard-card { top: 41px; }
+            .floating-note { right: -3px; bottom: 27px; }
+            .office-grid { gap: 42px; }
+            .office-gallery { min-height: 370px; }
+            .pricing-layout { gap: 30px; }
+            .apply-panel { grid-template-columns: .68fr 1.32fr; }
+            .apply-aside, .apply-form-wrap { padding-inline: 25px; }
+            .faq-layout { gap: 35px; }
+        }
+        @media (max-width: 700px) {
+            .container { width: min(100% - 36px, 520px); }
+            .nav { min-height: 68px; }
+            .nav > .button { display: none; }
+            .menu-toggle { display: grid; place-items: center; }
+            .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { display: block; width: 17px; height: 1.5px; background: var(--text); content: ""; transition: transform .2s ease; }
+            .menu-toggle span { position: relative; }
+            .menu-toggle span::before { position: absolute; top: -5px; }
+            .menu-toggle span::after { position: absolute; top: 5px; }
+            .menu-toggle[aria-expanded="true"] span { background: transparent; }
+            .menu-toggle[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+            .menu-toggle[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+            .nav-links { position: absolute; top: 68px; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 10px 24px 18px; border-bottom: 1px solid var(--line); background: #091b2b; }
+            .nav-links.open { display: flex; flex-direction: column; }
+            .nav-links a { padding: 11px 0; border-bottom: 1px solid rgba(215,235,222,.07); }
+            .hero { padding: 65px 0 50px; }
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero h1 { max-width: 560px; font-size: clamp(3rem, 13vw, 4.65rem); }
+            .hero-copy > p { font-size: .96rem; }
+            .hero-art { min-height: 355px; margin-top: 2px; }
+            .art-orbit { width: 330px; height: 330px; }
+            .dashboard-card { top: 25px; width: min(100%, 390px); }
+            .floating-note { right: 0; bottom: 15px; }
+            .side-label { left: 0; }
+            .trust-inner { grid-template-columns: 1fr 1fr; gap: 15px 0; padding: 19px 0; }
+            .trust-item { justify-content: flex-start; padding-left: 10px; font-size: .72rem; }
+            .trust-item + .trust-item { border-left: 0; }
+            .trust-item:nth-child(even) { border-left: 1px solid var(--line); padding-left: 19px; }
+            .office-section { padding: 72px 0 78px; }
+            .office-grid { grid-template-columns: 1fr; gap: 36px; }
+            .office-gallery { min-height: 330px; }
+            .office-copy h2 { font-size: clamp(2.2rem, 9vw, 3rem); }
+            .services { padding: 77px 0 65px; }
+            .section-heading { margin-bottom: 29px; }
+            .services-grid { grid-template-columns: 1fr; gap: 11px; }
+            .service-card { min-height: auto; padding: 21px; }
+            .service-card h3 { margin-top: 15px; }
+            .pricing { padding: 11px 0 75px; }
+            .pricing-layout { grid-template-columns: 1fr; gap: 27px; }
+            .price-card { padding: 21px; }
+            .price-options { gap: 9px; }
+            .price-option { padding: 14px; }
+            .price-option strong { font-size: 1.5rem; }
+            .apply-section { padding: 3px 0 75px; }
+            .apply-panel { grid-template-columns: 1fr; }
+            .apply-aside { padding: 27px 24px; }
+            .apply-aside h2 { max-width: 400px; }
+            .steps { grid-template-columns: 1fr; gap: 11px; margin-top: 23px; }
+            .apply-form-wrap { padding: 26px 21px; }
+            .form-heading { flex-direction: column; gap: 8px; }
+            .form-grid { grid-template-columns: 1fr; gap: 14px; }
+            .field-full { grid-column: auto; }
+            .form-bottom { grid-template-columns: 1fr; }
+            .form-bottom .button { width: 100%; }
+            .faq { padding: 0 0 70px; }
+            .faq-layout { grid-template-columns: 1fr; gap: 20px; }
+            .footer-top { flex-direction: column; padding: 30px 0 22px; }
+            .footer-bottom { flex-direction: column; gap: 5px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+            .reveal { opacity: 1; transform: none; }
+        }
