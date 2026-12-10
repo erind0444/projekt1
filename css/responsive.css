@@ -13,8 +13,9 @@
         }
         @media (max-width: 700px) {
             .container { width: min(100% - 36px, 520px); }
-            .nav { min-height: 68px; }
+            .nav { min-height: 68px; gap: 12px; }
             .nav > .button { display: none; }
+            .language-toggle { margin-left: auto; }
             .menu-toggle { display: grid; place-items: center; }
             .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { display: block; width: 17px; height: 1.5px; background: var(--text); content: ""; transition: transform .2s ease; }
             .menu-toggle span { position: relative; }

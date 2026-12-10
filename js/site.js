@@ -3,13 +3,13 @@ const menuToggle = document.querySelector(".menu-toggle");
         menuToggle.addEventListener("click", () => {
             const expanded = menuToggle.getAttribute("aria-expanded") === "true";
             menuToggle.setAttribute("aria-expanded", String(!expanded));
-            menuToggle.setAttribute("aria-label", expanded ? "Hap menynë" : "Mbyll menynë");
+            menuToggle.setAttribute("aria-label", window.translateSiteText(expanded ? "Hap menynë" : "Mbyll menynë"));
             navLinks.classList.toggle("open", !expanded);
         });
         navLinks.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
             navLinks.classList.remove("open");
             menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.setAttribute("aria-label", "Hap menynë");
+            menuToggle.setAttribute("aria-label", window.translateSiteText("Hap menynë"));
         }));
 
         document.getElementById("year").textContent = new Date().getFullYear();
